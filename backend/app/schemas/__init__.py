@@ -1,0 +1,1 @@
+"""Package schemas — Pydantic models cho API layer."""

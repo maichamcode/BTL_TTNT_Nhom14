@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Data & artifacts (generated at runtime)
+data/uploads/*
+data/processed/*
+data/sample_*.csv
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+artifacts/models/*
+artifacts/results/*
+artifacts/*.joblib
+!artifacts/.gitkeep
+!artifacts/models/.gitkeep
+!artifacts/results/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
